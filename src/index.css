@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 font-sans antialiased;
+  line-height: 1.5;
+}
+
+::selection {
+  background: #0284c7;
+  color: #fff;
+}
+
+.mono-label {
+  @apply font-mono text-[11px] font-medium uppercase tracking-[0.18em];
+}
+
+.section-pad {
+  @apply px-5 sm:px-8 lg:px-12 xl:px-16;
+}
+
+@keyframes scroll-x {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-scroll-x {
+  animation: scroll-x 38s linear infinite;
+}
+
+.animate-scroll-x:hover {
+  animation-play-state: paused;
+}
